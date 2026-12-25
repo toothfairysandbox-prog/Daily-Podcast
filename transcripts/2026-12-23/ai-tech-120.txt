@@ -1,0 +1,9 @@
+Anthropic shipped Claude 5.6, and the real story is a quiet downgrade: it drops guaranteed JSON outputs and now bills you even when the model fails to produce valid structured output. That's a reliability promise a lot of production pipelines depended on, gone, and developers will need their own validation and retry logic to cover the gap.
+
+Mathematicians are also pushing back on OpenAI and Anthropic for claiming to have solved major open problems without publishing proofs anyone can check — "show your work" is the basic standard in the field, and skipping it makes big claims hard to trust.
+
+On the ground, autonomous vehicles are becoming a real multi-player race: Uber and WeRide are expanding self-driving to London, and Lucid just shipped its first commercial robotaxi batch to California with Uber and Nuro.
+
+The overhyped pick: Friend's AI companion pendant, now nine hundred ninety nine dollars a month with web browsing and shopping added. The price is the headline, not any real leap in what it can do.
+
+Watch Cognition's Devin coding agent landing on iPhone and iPad, and watch the FTC's new lawsuit against Roblox over child safety claims — it could reshape how platforms market safety to parents.

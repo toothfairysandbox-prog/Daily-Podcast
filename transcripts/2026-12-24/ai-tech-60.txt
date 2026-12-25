@@ -1,0 +1,3 @@
+A court in Amsterdam ordered Meta to immediately stop selling its smart glasses across the Netherlands, ruling the device lacks privacy safeguards for people recorded without consent and violates GDPR. It's the sharpest legal hit yet on always-on camera wearables and gives other European regulators a precedent to use.
+
+Separately, Jensen Huang said Nvidia will now operate as a frontier AI model company itself, not just sell the chips others use to build one — putting it in competition with its own biggest customers. And Cloudflare reported a three thousand percent jump in cyberattack response calls this December, driven by AI-powered hacking tools.

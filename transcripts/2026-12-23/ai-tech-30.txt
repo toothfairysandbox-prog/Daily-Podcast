@@ -1,0 +1,1 @@
+Anthropic's new Claude 5.6 drops its guaranteed JSON output promise and now bills you even on failures — a real setback for anyone running production pipelines on it. Separately, mathematicians are demanding OpenAI and Anthropic publish actual proofs behind their claimed math breakthroughs, since neither has shown verifiable work.

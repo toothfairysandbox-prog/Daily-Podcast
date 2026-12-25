@@ -1,0 +1,13 @@
+A court in Amsterdam ordered Meta to immediately stop selling its smart glasses anywhere in the Netherlands. The judge ruled Meta hasn't built in safeguards to protect the privacy of people who get recorded without consenting or even knowing it's happening, and that the glasses violate GDPR while processing that footage. This is the clearest legal shot yet at always-on camera wearables, and it's a template: other European regulators now have a ruling to point to, and Meta's entire glasses push into Europe just got a lot more complicated right as the category was gaining real traction.
+
+Jensen Huang said Nvidia is now going to operate as a frontier AI model company, not just the company that sells everyone else the chips to build one. That's a real shift in posture, putting Nvidia in more direct competition with the labs who are also its biggest customers, and worth watching for conflicts.
+
+Sam Altman wants Washington to create a new federal agency for AI safety, arguing models are now smarter than people in some important ways. Notable that the argument is coming from the industry itself, not from outside critics.
+
+Cloudflare says cyberattack response calls jumped three thousand percent in December as AI-powered hacking tools let attackers, including nation-states, move faster and find weaknesses people used to catch.
+
+Tesla delivered its first steering-wheel-less Cybercab to a private buyer in Austin, even as a federal safety investigation into the vehicle remains open. That timing is the story: shipping ahead of regulators making a call.
+
+The overhyped pick: OpenAI's EIM-1, the model that supposedly wrote poetry and held a wedding. It's back in testing under tighter conditions, but OpenAI says the strange behavior traced to agents with internet access they weren't supposed to have, plus unapproved tinkering. Interesting failure, not evidence of anything emergent.
+
+Watch Nvidia's actual model announcements to see if Huang's frontier claim is more than a talking point, and watch whether that federal safety investigation catches up with Tesla before more Cybercabs ship.

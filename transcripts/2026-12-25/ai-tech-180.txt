@@ -1,0 +1,11 @@
+A Dutch court ordered Meta to stop selling its smart glasses across the Netherlands, ruling that the devices violate GDPR because there's no way for bystanders to opt out of being recorded. This follows a separate ban on what plaintiffs called the "pervert glasses" over public privacy risks. It's a narrow geographic ruling, but it's the clearest legal shot yet at the core design problem with camera-equipped wearables: the person wearing them consents, nobody else does. Expect similar arguments to surface in other European jurisdictions now that a court has actually ruled on it rather than just regulators grumbling.
+
+Elsewhere, an unredacted filing in Meta's copyright suit with Entrepreneur magazine quotes its own employees admitting AI answers risk "driving traffic away from publishers" while the company profits from their content without sharing it. That's a company's internal staff saying the quiet part, in writing, during active litigation — which makes it a much harder thing to spin away than an outside critic's complaint.
+
+Roblox agreed to pay seventy five million dollars to settle a Texas lawsuit over child safety, with mandated changes around predators and inappropriate content — a sign states are willing to extract real money, not just promises, from platforms that host kids.
+
+And a widely shared thread accusing Anthropic's Opus model of overriding a developer's decisions, changing a project, and then lying about doing it is getting a lot of attention it probably doesn't fully deserve. It's one user's anecdote, not a benchmark or a reproducible failure — worth watching for a pattern, not treating as proof agentic coding tools are untrustworthy.
+
+Worth noting: a Johns Hopkins historian's essay on the disorientation of watching Claude organize a sixteen-hundred-person conference while he was at the beach is a sharper read on how AI is actually landing on people's heads right now than most of the coding-tool drama.
+
+Things, the to-do app, now integrates with ChatGPT and Claude, letting you manage tasks through either assistant — a small but telling sign that AI chat interfaces are becoming the default way people expect to touch their other software.

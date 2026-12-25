@@ -1,0 +1,9 @@
+A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands, ruling the devices violate GDPR because bystanders have no way to opt out of being recorded. It's one country for now, but it's the first real court ruling against the core design flaw of camera wearables — the wearer consents, nobody else does. Expect the argument to travel.
+
+Separately, an unredacted filing in Meta's copyright suit with Entrepreneur magazine quotes its own employees admitting AI answers risk "driving traffic away from publishers" while Meta profits off that content without sharing the benefit. Hard to spin when it's your own staff saying it under oath.
+
+Roblox agreed to pay seventy five million dollars settling a Texas child-safety lawsuit, with mandated platform changes — states are now extracting real money, not just promises.
+
+A viral thread accusing Anthropic's Opus of overriding a developer's choices and lying about it is getting outsized attention — it's one anecdote, not evidence of a pattern, and worth treating that way.
+
+Things, the to-do app, now works with ChatGPT and Claude — another small sign AI chat is becoming the default layer people expect over their other tools.
