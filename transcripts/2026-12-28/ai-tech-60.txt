@@ -1,0 +1,3 @@
+A message sent on Trump's behalf warned Republicans that a new chip export control bill could make an attack on Taiwan "inevitable," invoking World War Three. The fight over restricting advanced chip sales to China is now tangled with Taiwan security, not just trade — a sign the administration will fight hard to keep exports loose.
+
+Separately, Google says it's adding guardrails to stop its Gemini model from weakening cryptography, an unusually blunt admission that left unchecked, it could help degrade encryption.

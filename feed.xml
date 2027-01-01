@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>What's Up?</title>
+    <link>https://toothfairysandbox-prog.github.io/Daily-Podcast/</link>
+    <description>A daily brief you build yourself: markets, tech, sport, business, the world, science and health.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 01 Jan 2027 15:09:39 +0000</lastBuildDate>
+    <atom:link href="https://toothfairysandbox-prog.github.io/Daily-Podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>What's Up?</itunes:author>
+    <itunes:summary>A daily brief you build yourself: markets, tech, sport, business, the world, science and health.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+    <itunes:image href="https://toothfairysandbox-prog.github.io/Daily-Podcast/icons/icon-512.png"/>
+    <item>
+      <title>Stocks sell off, yields jump on first trading day</title>
+      <description>The new year opens with a risk-off jolt as Treasury yields spike and every major US index slides.</description>
+      <pubDate>Fri, 01 Jan 2027 15:02:10 +0000</pubDate>
+      <guid isPermaLink="false">2027-01-01</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2027-01-01/markets-180.mp3" length="886032" type="audio/mpeg"/>
+      <itunes:duration>147</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cuba Tensions Escalate as Iran Threatens Response</title>
+      <description>Trump weighs new strikes on both Cuba and Iran while deadly disasters hit Kashmir and Turkey.</description>
+      <pubDate>Thu, 31 Dec 2026 14:45:59 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-31</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-12-31/world-180.mp3" length="710064" type="audio/mpeg"/>
+      <itunes:duration>118</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Markets drift as Fed minutes loom, oil slides</title>
+      <description>Stocks are flat and crude is sinking as Wall Street waits on Fed minutes and digests a fresh wave of AI chip deals.</description>
+      <pubDate>Wed, 30 Dec 2026 14:46:17 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-30</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-12-30/markets-180.mp3" length="1362048" type="audio/mpeg"/>
+      <itunes:duration>170</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Quiet Tuesday, but yields and Cuba loom large</title>
+      <description>Ten-year yields push above five percent as markets wait on Fed minutes and digest fallout from U.S. strikes on Cuba.</description>
+      <pubDate>Tue, 29 Dec 2026 14:46:02 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-29</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-12-29/markets-180.mp3" length="930528" type="audio/mpeg"/>
+      <itunes:duration>155</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Cuba Strike and Chip Curbs Hit Stocks</title>
+      <description>A U.S. strike on Cuba and new chip restrictions send tech lower while defensive sectors and energy hold up.</description>
+      <pubDate>Mon, 28 Dec 2026 14:46:04 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-28</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-12-28/markets-180.mp3" length="1435052" type="audio/mpeg"/>
+      <itunes:duration>179</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Quiet Christmas session, stocks grind higher on China AI chip curbs</title>
+      <description>A thin holiday session with light volume, but stocks are higher as Washington moves on China chip access.</description>
+      <pubDate>Fri, 25 Dec 2026 14:45:56 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-25</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-12-25/markets-180.mp3" length="1435052" type="audio/mpeg"/>
+      <itunes:duration>179</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>US-China Truce Fuels Six-Day Rally</title>
+      <description>Stocks climb on trade truce optimism even as core inflation hits a three-year high.</description>
+      <pubDate>Thu, 24 Dec 2026 14:46:02 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-12-24/markets-180.mp3" length="1283712" type="audio/mpeg"/>
+      <itunes:duration>160</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Hot inflation print hits stocks, oil drops</title>
+      <description>A hotter-than-expected core inflation reading is souring the mood on tech while crude slides and European stocks jump.</description>
+      <pubDate>Wed, 23 Dec 2026 14:45:59 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-23</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-12-23/markets-180.mp3" length="897552" type="audio/mpeg"/>
+      <itunes:duration>149</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chip Export Bill Hits Tech, Energy Leads</title>
+      <description>New AI export controls slam chip stocks while energy and staples catch a bid and yields push further above five percent.</description>
+      <pubDate>Tue, 22 Dec 2026 14:46:10 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-22</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-12-22/markets-180.mp3" length="881136" type="audio/mpeg"/>
+      <itunes:duration>146</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Crimean Bridge cut, Serbia blast blamed on Russia</title>
+      <description>Ukraine says Putin's bridge to Crimea is fully severed, while Europe investigates Russia's hand in a deadly Serbian factory blast.</description>
+      <pubDate>Mon, 21 Dec 2026 14:45:50 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-21</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-12-21/world-180.mp3" length="761616" type="audio/mpeg"/>
+      <itunes:duration>126</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Tech leads stocks higher as Korea stuns</title>
+      <description>Tech and energy push US stocks up as Korea's market jumps six percent and Treasury yields rise across the curve.</description>
+      <pubDate>Mon, 30 Nov 2026 14:45:54 +0000</pubDate>
+      <guid isPermaLink="false">2026-11-30</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-11-30/markets-180.mp3" length="813744" type="audio/mpeg"/>
+      <itunes:duration>135</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Markets rebound as Nvidia's lifeline fuels rally</title>
+      <description>Stocks are clawing back a brutal November as Nvidia news sparks a global rally and Asian markets explode higher.</description>
+      <pubDate>Fri, 27 Nov 2026 14:45:49 +0000</pubDate>
+      <guid isPermaLink="false">2026-11-27</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-11-27/markets-180.mp3" length="861264" type="audio/mpeg"/>
+      <itunes:duration>143</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Global rally lifts bargain hunters, tech still wobbly</title>
+      <description>Global markets rally on bargain-hunting even as tech jitters persist and hot inflation keeps the Fed on edge.</description>
+      <pubDate>Thu, 26 Nov 2026 14:45:49 +0000</pubDate>
+      <guid isPermaLink="false">2026-11-26</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-11-26/markets-180.mp3" length="902448" type="audio/mpeg"/>
+      <itunes:duration>150</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Tech-led selloff hits Nasdaq as inflation runs hot</title>
+      <description>A hotter inflation reading and Nvidia's Huang drama send the Nasdaq down sharply, with Korea's market getting hit even harder overnight.</description>
+      <pubDate>Wed, 25 Nov 2026 14:46:08 +0000</pubDate>
+      <guid isPermaLink="false">2026-11-25</guid>
+      <enclosure url="https://toothfairysandbox-prog.github.io/Daily-Podcast/audio/2026-11-25/markets-180.mp3" length="985680" type="audio/mpeg"/>
+      <itunes:duration>164</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

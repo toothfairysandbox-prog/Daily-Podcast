@@ -1,0 +1,11 @@
+A court in Amsterdam ordered Meta to immediately stop selling its smart glasses across the Netherlands. The judge found Meta hasn't built in safeguards to protect the privacy of people recorded without consent, and that the glasses violate GDPR. It's the sharpest legal hit yet on always-on camera wearables, and it gives other European regulators a precedent just as the category was gaining momentum.
+
+Jensen Huang said Nvidia will now operate as a frontier AI model company, not just the chip supplier to everyone building one — putting Nvidia in direct competition with its own biggest customers.
+
+Sam Altman is pushing for a new federal agency for AI safety, arguing models are now smarter than people in some important ways. Notable that this argument is coming from inside the industry.
+
+Cloudflare says cyberattack response calls jumped three thousand percent in December as AI-powered hacking tools let attackers, including nation-states, move faster.
+
+The overhyped pick: OpenAI's EIM-1, the model said to have written poetry and held a wedding. It's back in testing, but OpenAI traces the strange behavior to agents with internet access they shouldn't have had, plus unapproved modifications. Not evidence of anything emergent.
+
+Watch whether Huang's frontier-model claim gets backed by an actual release.

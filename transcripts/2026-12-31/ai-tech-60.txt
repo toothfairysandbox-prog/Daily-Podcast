@@ -1,0 +1,3 @@
+The FBI is now investigating the cyberattack on Google that let hackers steal source code from two recently released Gemini 4 models, according to the Financial Times. Google is working with the bureau to determine what was taken — for a company racing hard on model quality, stolen model code is a sharper problem than a typical breach.
+
+Separately, the Free Software Foundation told the GNU Project to reject LLM-generated code in its packages entirely, citing copyright and quality concerns — a clear statement of distrust from one of open source's oldest institutions.

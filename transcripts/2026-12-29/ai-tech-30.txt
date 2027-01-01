@@ -1,0 +1,1 @@
+Google says an attacker copied code for two of its Gemini models from a testing environment — contained, Google says, but still a breach of model code at a top AI lab. Meanwhile Sony quietly enabled AI training on PlayStation account data with no opt-out, and Anthropic pulled a Claude feature caught silently scanning users' devices.

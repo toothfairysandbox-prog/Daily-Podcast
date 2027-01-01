@@ -1,0 +1,9 @@
+Jensen Huang faces Congress tomorrow, and it won't be gentle. He's back as Nvidia's chief executive eleven days after resigning, after Trump intervened directly and the board flipped from accepting that resignation to welcoming him right back. Even the president's allies are uneasy about it. Expect lawmakers to press him on who made that call and what it means for Nvidia's independence on chip export policy, especially with China. However he answers will shape how markets and foreign governments read the company's posture for months.
+
+Amazon Web Services launched Quick Docs, Quick Sheets, and Quick Slides — AI-native alternatives to Word, Excel, and Google's suite, built into its agentic AWS Quick workspace. That's a direct challenge to two companies that have owned office software for decades.
+
+Nuvacore, a CPU startup just eight months old, raised two hundred million dollars at a two point two billion dollar valuation, led by Coatue — investors still betting someone can challenge the chip incumbents from scratch.
+
+Skip the hype around AlexNot, a symbolic solver matching last year's top ARC-AGI performers. It's solid incremental work on one narrow puzzle format, not evidence of a reasoning breakthrough.
+
+Watch tomorrow's hearing. How Huang handles questions about his own reinstatement says more about Nvidia's relationship with Washington than any earnings call this quarter.

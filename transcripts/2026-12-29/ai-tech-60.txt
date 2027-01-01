@@ -1,0 +1,3 @@
+Google says an attacker got into a testing environment and copied code for two Gemini models, called Hydrogen and Carbon. Google insists it was contained to testing, not production, but it's still a lab admitting someone walked out with model code.
+
+Separately, Sony updated PlayStation's privacy policy to allow AI training on account data with no opt-out, and Anthropic pulled a Claude Desktop module after it was caught silently running system queries on users' machines without disclosure. Two more examples of AI data practices users found out about only after the fact.

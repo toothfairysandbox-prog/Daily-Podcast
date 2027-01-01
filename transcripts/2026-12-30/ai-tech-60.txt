@@ -1,0 +1,3 @@
+The FBI is investigating a breach at Google that let hackers steal code from two newly released Gemini models — Google's cooperating, but how much was taken, including whether model weights were touched, isn't clear yet. It's a sharper kind of theft than a typical breach, and caps a year of near-monthly AI security disasters.
+
+Also: Meta's AI chief Alexandr Wang reportedly told founders, in a recording obtained by the New York Times, that AI would outrun human capability and predicted a society where people don't work — privately far blunter than Meta's public messaging.

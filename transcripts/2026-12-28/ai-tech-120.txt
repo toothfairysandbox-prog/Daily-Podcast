@@ -1,0 +1,7 @@
+A message sent on Trump's behalf warned Republicans that a new chip export control bill could make an attack on Taiwan "inevitable," explicitly invoking World War Three. The fight over restricting advanced chip sales to China is now tangled with Taiwan Strait security, not just trade — and it signals the administration will spend real capital keeping exports loose.
+
+Google says it's adding guardrails to stop Gemini from weakening cryptography, an unusually direct admission that a general model can otherwise help degrade encryption. A researcher's claim that Anthropic is scraping outside work and banning complaining accounts gained traction on Hacker News — unverified, but worth watching given how much AI research depends on access to these platforms. And Asia-Pacific ended the year on high cyber alert: a suspected AI-assisted attack hit China's payment sector, Vodafone confirmed a breach, and researchers found weak RSA keys in China's passport-issuing certificates.
+
+The one getting more credit than it deserves: the idea that AI is quietly "breaking our faith in the written world." Publishers pulling AI-assisted books is a governance failure, not proof the technology itself is undermining literature.
+
+Watch how fast that chip export bill moves now that the White House has framed it as a war-risk vote.

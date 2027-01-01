@@ -1,0 +1,1 @@
+The FBI is investigating the hack on Google that stole source code from two new Gemini 4 models, the Financial Times reports. For a company racing on model quality, losing actual model code is worse than a typical data leak, and the scope is still unclear. Separately, GNU just told contributors: no LLM-generated code, period.

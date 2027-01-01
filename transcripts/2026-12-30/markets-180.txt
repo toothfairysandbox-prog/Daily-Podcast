@@ -1,0 +1,11 @@
+Wall Street is quiet this morning, mostly because it's waiting. Fed minutes are due out, and until then nobody wants to make a big move. The more interesting action is underneath the surface. Oracle is reportedly lining up as much as fifteen point seven billion dollars from Broadcom to buy chips it would lease to OpenAI — a deal that would cut OpenAI's dependence on Nvidia for inference work and shows how much money is still chasing the AI buildout even as index levels barely budge. Apple, meanwhile, has reportedly agreed to pay Samsung thirty percent more for mobile memory chips, a sign that the memory crunch tied to AI demand is now hitting consumer electronics pricing directly.
+
+Seventeen minutes into the session, the S&P 500 is up a tenth of a percent, the Nasdaq is up about the same, the Dow is barely higher, and the Russell 2000 is slightly negative. Nothing dramatic. Overseas, the real mover is Hong Kong — the Hang Seng is up a full percent — with Shanghai and the Nikkei also firmer, while South Korea's Kospi is down over one percent.
+
+Technology is the clear sector leader, up nearly half a percent, helped by that Oracle-Broadcom chip news and continued momentum in AI infrastructure names — SK Hynix is climbing on chip demand, and Fermi and NRG Energy are both getting bid up on hyperscaler power deals. On the other end, energy is the worst performer, down over half a percent, tracking crude oil's nearly three percent drop. Consumer staples and communication services are soft too, with no single catalyst standing out there.
+
+Treasuries are a little more interesting than the stock tape. The ten-year yield is up three basis points to five point zero seven percent, the thirty-year is up two basis points, and the two-year is flat. The curve remains positively sloped at twenty-two basis points — a market still pricing in growth, not panic, even as one strategist out this morning argues the Fed could pivot dovish sooner than people expect.
+
+Worth a read if you have time: MarketWatch's piece on the S&P and Dow both posting their first "death crosses" since April twenty twenty-five — a technical signal, not a forecast, but one that's got people debating whether a Santa Claus rally is still possible.
+
+"It is not the mountain we conquer, but ourselves." Edmund Hillary.

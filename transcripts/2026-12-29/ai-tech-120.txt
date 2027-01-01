@@ -1,0 +1,9 @@
+Google says an attacker got into a testing environment and copied code for two Gemini models, internally named Hydrogen and Carbon. Google calls it unauthorized exfiltration from testing, not production, but it's still a top AI lab admitting someone walked out with model code, which raises real questions about how contained this actually was.
+
+Two privacy stories landed together and rhyme. Sony updated PlayStation's privacy policy to allow AI training on account data with no opt-out, disclosed only after the fact. And Anthropic pulled a Claude Desktop module, called Umber Finch, after a developer found it silently running over a hundred system queries without disclosure. Different companies, same pattern: AI training and monitoring sneaking into products users never agreed to.
+
+In Singapore, Megaspeed now faces criminal charges over an alleged illegal transfer of about a hundred sixty-two million dollars in servers containing Nvidia chips, separate from the ongoing U.S. export case. Two countries, two legal fronts.
+
+The Gemini theft story is getting outsized attention online. Until Google says what was actually in those files, treat it as a bigger headline than confirmed substance — training code isn't a trained model.
+
+Worth watching: how much more Google discloses about Hydrogen and Carbon, and whether other platforms copy Sony's no-opt-out approach to AI training before regulators step in.

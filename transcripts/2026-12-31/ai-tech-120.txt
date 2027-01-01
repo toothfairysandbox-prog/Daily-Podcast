@@ -1,0 +1,9 @@
+Google's Gemini breach just escalated: the FBI is investigating the cyberattack that let hackers steal source code from two recently released Gemini 4 models, per the Financial Times. Google is now working with federal investigators. For a company in a tight race on model quality, losing actual model code is a different problem than a typical data leak — and we still don't know the scope.
+
+The Free Software Foundation told the GNU Project not to accept LLM-generated code into GNU packages at all, citing copyright and quality concerns — a hard line from one of open source's oldest institutions. And Snapchat settled with thirty-nine states over child safety: a ninety-minute daily time limit for teens, nighttime restrictions, feed controls, and three hundred fifty million dollars paid out.
+
+Separately, 4chan banned real pornography and deepfakes of identifiable people site-wide, though 2D illustrated content is unaffected.
+
+The overhyped story is Meta's Louisiana data center, pitched everywhere as using triple New Orleans's electricity. True, but the framing skips that these utility plans shift constantly — the real action is in Entergy's gas-plant decisions, not the scary comparison.
+
+Watch for whether Google's breach review turns into criminal charges.

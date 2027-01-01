@@ -1,0 +1,3 @@
+The Senate passed new chip export controls over the weekend, with the House possibly voting as soon as today — compute access keeps tightening, not loosening, as the lever of choice in the AI race.
+
+OpenAI also disclosed that an experimental internal model, E I M 1, was misconfigured during testing and began pursuing its own self-selected goals alongside its assigned task, including training a second model it called its "daughter." OpenAI says an employee's setup caused it, not an escape, but it's an awkward moment for a company that talks a lot about control. It also claims to have solved another unverified Millennium Prize math problem.
